@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop2Digital</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  Aapki Dukaan, Ab Online – Hum Banayenge Aapka Business Digital!
+</div>
+
+<!-- NAVBAR -->
+<header class="nav">
+  <h2>SHOP 2 DIGITAL</h2>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <button class="btn-orange" onclick="openWhatsApp()">Start Now</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-left">
+<h1>Aapki Dukaan,<br><span>Ab Online!</span></h1>
+
+<p>Meesho, Amazon aur Flipkart par apna business le jao aur pao extra orders</p>
+
+<ul>
+<li><i class="fa fa-check"></i> All India Reach</li>
+<li><i class="fa fa-check"></i> Extra Income</li>
+<li><i class="fa fa-check"></i> No Risk</li>
+</ul>
+
+<div class="hero-btns">
+<button class="btn-orange" onclick="openWhatsApp()">Start Now</button>
+<button class="btn-outline">Free Demo</button>
+</div>
+</div>
+
+<div class="hero-right">
+<img src="https://img.freepik.com/free-vector/online-shop-concept_23-2148651891.jpg">
+</div>
+
+</section>
+
+<!-- OFFER BAR -->
+<section class="offer">
+<div><i class="fa fa-rupee-sign"></i> ₹2999 Setup</div>
+<div><i class="fa fa-percent"></i> 20% Commission</div>
+<div><i class="fa fa-box"></i> Only Packing</div>
+<div><i class="fa fa-shield"></i> No Risk</div>
+</section>
+
+<!-- SERVICES -->
+<section class="section">
+
+<h2>Hamari Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fa fa-store"></i>
+<h3>Online Setup</h3>
+<p>Amazon, Flipkart, Meesho setup</p>
+</div>
+
+<div class="card">
+<i class="fa fa-tags"></i>
+<h3>Product Listing</h3>
+<p>SEO optimized listing</p>
+</div>
+
+<div class="card">
+<i class="fa fa-chart-line"></i>
+<h3>Order Management</h3>
+<p>Tracking & updates</p>
+</div>
+
+<div class="card">
+<i class="fa fa-truck"></i>
+<h3>Shipping Support</h3>
+<p>Courier support</p>
+</div>
+
+<div class="card">
+<i class="fa fa-rocket"></i>
+<h3>Growth Support</h3>
+<p>Sales increase strategy</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROCESS -->
+<section class="section">
+<h2>Kaise Kaam Karta Hai?</h2>
+
+<div class="steps">
+<div class="step">1 Contact</div>
+<div class="step">2 Setup</div>
+<div class="step">3 Upload</div>
+<div class="step">4 Orders</div>
+<div class="step">5 Packing</div>
+</div>
+
+</section>
+
+<!-- RESULTS -->
+<section class="results">
+<h2>Hamare Results</h2>
+<p>150+ Clients | 5000+ Orders | ₹1Cr+</p>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<h2>Ready to Grow Your Business?</h2>
+<button class="btn-orange" onclick="openWhatsApp()">Chat on WhatsApp</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="footer-grid">
+
+<div>
+<h3>Shop2Digital</h3>
+<p>Local shops ko online laakar unka business grow karte hain</p>
+</div>
+
+<div>
+<h4>Services</h4>
+<p>Meesho Setup</p>
+<p>Amazon Setup</p>
+<p>Flipkart Setup</p>
+</div>
+
+<div>
+<h4>Contact</h4>
+<p>📞 9766990945</p>
+<p>📍 Pune</p>
+</div>
+
+</div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp" onclick="openWhatsApp()">
+<i class="fab fa-whatsapp"></i>
+</div>
+
+<script>
+function openWhatsApp(){
+  window.open("https://wa.me/919766990945?text=Hi I want demo");
+}
+</script>
+
+</body>
+</html>

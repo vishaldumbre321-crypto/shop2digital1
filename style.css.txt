@@ -1,0 +1,158 @@
+body{
+  margin:0;
+  font-family:Poppins, sans-serif;
+  background:#f5f7fb;
+}
+
+/* TOP BAR */
+.topbar{
+  background:#1e4ed8;
+  color:white;
+  text-align:center;
+  padding:8px;
+}
+
+/* NAVBAR */
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:#0b2c5f;
+  color:white;
+}
+
+.nav a{
+  color:white;
+  margin:0 10px;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  padding:60px;
+  background:white;
+  align-items:center;
+}
+
+.hero-left{
+  flex:1;
+}
+
+.hero span{
+  color:#ff7a00;
+}
+
+.hero-right img{
+  width:400px;
+  border-radius:10px;
+}
+
+/* BUTTONS */
+.btn-orange{
+  background:#ff7a00;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.btn-outline{
+  border:2px solid #1e4ed8;
+  padding:10px 20px;
+  margin-left:10px;
+}
+
+/* OFFER */
+.offer{
+  display:flex;
+  justify-content:space-around;
+  background:#fff;
+  padding:20px;
+}
+
+/* SECTION */
+.section{
+  padding:50px;
+  text-align:center;
+}
+
+/* CARDS */
+.grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  margin:10px;
+  width:220px;
+  border-radius:10px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card i{
+  font-size:30px;
+  color:#ff7a00;
+}
+
+/* STEPS */
+.steps{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+/* RESULTS */
+.results{
+  background:#0b2c5f;
+  color:white;
+  padding:40px;
+}
+
+/* CTA */
+.cta{
+  background:#ff7a00;
+  color:white;
+  padding:40px;
+}
+
+/* FOOTER */
+footer{
+  background:#0b2c5f;
+  color:white;
+  padding:30px;
+}
+
+.footer-grid{
+  display:flex;
+  justify-content:space-around;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  padding:15px;
+  border-radius:50%;
+  color:white;
+  font-size:20px;
+  cursor:pointer;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.hero{
+  flex-direction:column;
+}
+.footer-grid{
+  flex-direction:column;
+  text-align:center;
+}
+}

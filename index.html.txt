@@ -52,7 +52,7 @@
 </div>
 
 <div class="hero-right">
-<img src="https://img.freepik.com/free-vector/online-shop-concept_23-2148651891.jpg">
+<img src="https://img.freepik.com/free-vector/online-shop-concept_23-2148651891.png">
 </div>
 
 </section>
